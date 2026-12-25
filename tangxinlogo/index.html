@@ -1,0 +1,703 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>溏心logo网页版_品牌标识在线下载_溏心蛋视觉规范</title>
+<meta name="description" content="溏心logo网页版是溏心品牌官方标识展示页，提供主标识、横版组合、图形图标与反白版本的在线预览、色值规范、最小尺寸说明及下载链接。">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#12312E">
+<link rel="canonical" href="https://www.tangxin-brand.cn/logo">
+<meta property="og:title" content="溏心logo网页版_品牌标识在线下载_溏心蛋视觉规范">
+<meta property="og:description" content="在线查看与下载溏心品牌标识，配套标准色值、最小尺寸与使用禁区说明。">
+<meta property="og:type" content="website">
+<style>
+*{box-sizing:border-box}
+:root{
+  --ink:#12312E;
+  --ink-soft:#1D4A45;
+  --amber:#F0A22E;
+  --amber-deep:#C0700E;
+  --paper:#F7FAF9;
+  --card:#FCFEFD;
+  --mint:#E3EDE9;
+  --line:#D8E5E1;
+  --text:#162725;
+  --muted:#5C7570;
+  --radius:18px;
+  --max:1180px;
+}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--text);
+  font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei","Segoe UI",sans-serif;
+  font-size:clamp(15px,0.9rem + 0.2vw,17px);
+  line-height:1.78;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3{line-height:1.28;margin:0 0 .6em}
+p{margin:0 0 1em}
+ul{margin:0;padding:0;list-style:none}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:6px}
+.wrap{width:min(var(--max),92vw);margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.sprite{position:absolute;width:0;height:0;overflow:hidden}
+.mark{width:64px;height:64px}
+section{scroll-margin-top:84px}
+
+/* Header */
+.site-header{position:sticky;top:0;z-index:60;background:rgba(247,250,249,.93);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.62rem 0}
+.brand{display:flex;align-items:center;gap:.5rem;text-decoration:none;font-weight:800;letter-spacing:.06em}
+.brand .mark{width:34px;height:34px}
+.brand-name{font-size:1.3rem}
+.nav{display:flex;gap:1.35rem}
+.nav a{text-decoration:none;font-size:.95rem;color:var(--muted);padding:.2rem 0;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+.nav a:hover{color:var(--ink);border-color:var(--amber)}
+.header-actions{display:flex;align-items:center;gap:.55rem}
+.btn-fav,.nav-toggle{
+  font:inherit;font-size:.88rem;cursor:pointer;border-radius:999px;
+  border:1px solid var(--line);background:var(--card);color:var(--ink);
+  padding:.42rem .85rem;transition:background .2s,border-color .2s,color .2s
+}
+.btn-fav:hover,.nav-toggle:hover{border-color:var(--amber);background:#FFF7E9}
+.btn-fav[aria-pressed="true"]{background:var(--ink);color:#F4FAF8;border-color:var(--ink)}
+.nav-toggle{display:none}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;color:#EAF3F0;background:linear-gradient(158deg,#0E2A27 0%,#16413C 55%,#1F534C 100%);padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2.4rem,5vw,3.6rem)}
+.hero::after{content:"";position:absolute;left:44%;bottom:-42%;width:80vw;height:80vw;max-width:760px;max-height:760px;background:radial-gradient(circle at 50% 50%,rgba(240,162,46,.3),transparent 62%);pointer-events:none}
+.hero-grid{position:relative;z-index:1;display:grid;gap:2.2rem;align-items:center}
+.eyebrow{display:inline-block;font-size:.8rem;letter-spacing:.22em;color:var(--amber);margin:0 0 .9rem}
+.hero h1{font-size:clamp(1.75rem,4.6vw,2.9rem);margin-bottom:.7rem}
+.hero-lede{color:#C9DEDA;max-width:36em}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin:1.4rem 0 1.8rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.4rem;text-decoration:none;font-size:.94rem;font-weight:600;padding:.68rem 1.25rem;border-radius:999px;border:1px solid transparent;cursor:pointer;font-family:inherit;transition:transform .2s,background .2s,border-color .2s,color .2s}
+.btn-primary{background:var(--amber);color:#241703}
+.btn-primary:hover{background:#FFB84D;transform:translateY(-2px)}
+.btn-outline{border-color:rgba(234,243,240,.38);color:#EAF3F0}
+.btn-outline:hover{border-color:var(--amber);color:#FFD79A}
+.btn-like{background:rgba(255,255,255,.08);color:#EAF3F0;border-color:rgba(234,243,240,.22)}
+.btn-like:hover{background:rgba(240,162,46,.22);border-color:var(--amber)}
+.btn-like[aria-pressed="true"]{background:var(--amber);color:#241703}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;border-top:1px solid rgba(234,243,240,.18);padding-top:1.2rem}
+.stats strong{display:block;font-size:1.5rem;color:var(--amber);line-height:1.2}
+.stats span{font-size:.85rem;color:#A9C5C0}
+.hero-plate{background:rgba(255,255,255,.06);border:1px solid rgba(234,243,240,.16);border-radius:26px;padding:clamp(1.6rem,4vw,2.6rem);text-align:center}
+.hero-plate .mark{width:clamp(110px,26vw,164px);height:auto;margin:0 auto .8rem;filter:drop-shadow(0 12px 24px rgba(0,0,0,.28))}
+.plate-word{font-size:clamp(1.6rem,4vw,2.2rem);font-weight:800;letter-spacing:.14em;margin:0 0 .4rem}
+.plate-cap{font-size:.82rem;color:#A9C5C0;letter-spacing:.08em;margin:0}
+
+/* Generic sections */
+.section{padding:clamp(2.6rem,6vw,4.4rem) 0}
+.section-alt{background:var(--mint)}
+.section h2{font-size:clamp(1.45rem,3.4vw,2.15rem)}
+.section-intro{color:var(--muted);max-width:48em}
+.cards{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));margin-top:1.8rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.3rem;transition:transform .25s,box-shadow .25s,border-color .25s}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 14px 32px rgba(18,49,46,.1);border-color:var(--amber)}
+.card h3{font-size:1.06rem;margin-bottom:.4rem}
+.card p{color:var(--muted);font-size:.93rem;margin:0}
+.card-num{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:var(--ink);color:var(--amber);font-weight:700;font-size:.9rem;margin-bottom:.7rem}
+
+/* Assets */
+.filters{display:flex;flex-wrap:wrap;gap:.9rem;justify-content:space-between;align-items:center;margin:1.6rem 0 .8rem}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.filter-chip{font:inherit;font-size:.85rem;cursor:pointer;padding:.38rem .9rem;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--muted);transition:background .2s,color .2s,border-color .2s}
+.filter-chip:hover{border-color:var(--amber);color:var(--ink)}
+.filter-chip.is-active{background:var(--ink);color:#F4FAF8;border-color:var(--ink)}
+.search input{font:inherit;font-size:.9rem;padding:.5rem .9rem;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--text);min-width:15rem;width:100%;max-width:22rem}
+.search input:focus{border-color:var(--amber)}
+.result-count{font-size:.85rem;color:var(--muted);margin:0 0 1.1rem}
+.assets{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(255px,1fr))}
+.asset{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1rem;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s}
+.asset:hover{transform:translateY(-5px);box-shadow:0 14px 32px rgba(18,49,46,.1);border-color:var(--amber)}
+.asset.hide{display:none}
+.asset-preview{display:flex;align-items:center;justify-content:center;gap:.6rem;height:150px;border-radius:14px;margin-bottom:.9rem;background:var(--mint)}
+.asset-preview .mark{width:70px;height:70px;filter:drop-shadow(0 6px 12px rgba(18,49,46,.14))}
+.asset-preview.dark{background:var(--ink)}
+.asset-preview.dark .mark{filter:none}
+.asset-preview .wordmark{font-weight:800;letter-spacing:.1em;font-size:1.35rem}
+.asset-preview.column{flex-direction:column;gap:.2rem}
+.asset-preview .stamp{display:flex;align-items:center;justify-content:center;width:96px;height:96px;border-radius:50%;border:2px solid var(--ink);background:#FCFEFD}
+.asset-preview .stamp .mark{width:58px;height:58px;filter:none}
+.asset h3{font-size:1.02rem;margin-bottom:.35rem}
+.asset p{font-size:.9rem;color:var(--muted);margin:0 0 .8rem;flex:1}
+.meta{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:.9rem}
+.meta li{font-size:.78rem;padding:.18rem .55rem;border-radius:6px;background:var(--mint);color:var(--ink-soft)}
+.btn-line{font:inherit;font-size:.85rem;font-weight:600;cursor:pointer;padding:.5rem .9rem;border-radius:10px;border:1px solid var(--ink);background:transparent;color:var(--ink);transition:background .2s,color .2s}
+.btn-line:hover{background:var(--ink);color:#F4FAF8}
+.empty{padding:1.4rem;border:1px dashed var(--line);border-radius:var(--radius);color:var(--muted);font-size:.92rem;text-align:center}
+
+/* Scenes */
+.scenes{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));margin-top:1.8rem}
+.scene{margin:0;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .25s,box-shadow .25s,border-color .25s}
+.scene:hover{transform:translateY(-5px);box-shadow:0 16px 34px rgba(18,49,46,.12);border-color:var(--amber)}
+.scene img{width:100%;height:auto;aspect-ratio:5/3;object-fit:cover}
+.scene figcaption{padding:1.1rem 1.2rem}
+.scene h3{font-size:1.03rem;margin-bottom:.35rem}
+.scene p{font-size:.9rem;color:var(--muted);margin:0}
+
+/* System */
+.system-grid{display:grid;gap:2rem;margin-top:1.8rem}
+.swatches{display:grid;gap:.8rem;grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+.swatch{font:inherit;text-align:left;cursor:pointer;display:flex;flex-direction:column;gap:.5rem;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.85rem;transition:border-color .2s,transform .2s}
+.swatch:hover{border-color:var(--amber);transform:translateY(-3px)}
+.chip-color{display:block;height:62px;border-radius:10px;border:1px solid rgba(18,49,46,.08)}
+.swatch-name{font-size:.92rem;font-weight:600}
+.swatch-hex{font-size:.8rem;color:var(--muted);letter-spacing:.05em}
+.rules{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.3rem}
+.rules h3{font-size:1.05rem}
+.rules li{position:relative;padding-left:1.35rem;font-size:.92rem;color:var(--muted);margin-bottom:.7rem}
+.rules li::before{content:"";position:absolute;left:0;top:.72em;width:8px;height:8px;border-radius:50%;background:var(--amber)}
+.rules li strong{color:var(--text)}
+
+/* FAQ */
+.faq{display:grid;gap:.75rem;margin-top:1.6rem}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.95rem 1.2rem;transition:border-color .2s}
+details[open]{border-color:var(--amber)}
+summary{cursor:pointer;font-weight:600;font-size:1rem;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:1rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--amber-deep);font-size:1.25rem;line-height:1;flex:none;transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin:.7rem 0 0;font-size:.93rem;color:var(--muted)}
+
+/* Footer */
+.site-footer{background:var(--ink);color:#C6DCD7;padding:clamp(2.2rem,5vw,3.2rem) 0 1.4rem}
+.footer-grid{display:grid;gap:1.6rem;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.footer-brand .mark{width:38px;height:38px}
+.footer-brand .brand-name{color:#F2F9F7}
+.site-footer h3{font-size:.95rem;color:#F2F9F7;margin-bottom:.6rem;letter-spacing:.06em}
+.site-footer a{color:#C6DCD7;text-decoration:none;font-size:.92rem}
+.site-footer a:hover{color:var(--amber)}
+.site-footer li{margin-bottom:.35rem}
+.site-footer p{font-size:.9rem;margin:0 0 .5em}
+.copyright{width:min(var(--max),92vw);margin:1.8rem auto 0;padding-top:1rem;border-top:1px solid rgba(198,220,215,.18);font-size:.82rem;color:#8FAEA8}
+
+/* Toast + top */
+.toast{position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,1.4rem);background:var(--ink);color:#F2F9F7;border-left:4px solid var(--amber);border-radius:10px;padding:.7rem 1.15rem;font-size:.88rem;box-shadow:0 12px 28px rgba(0,0,0,.24);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;max-width:88vw}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;border:none;background:var(--amber);color:#241703;font-size:1.1rem;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;box-shadow:0 8px 20px rgba(18,49,46,.22)}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+@media (min-width:1024px){
+  .hero-grid{grid-template-columns:1.08fr .92fr;gap:3rem}
+  .stats{grid-template-columns:repeat(4,1fr)}
+  .system-grid{grid-template-columns:1.15fr .85fr}
+  .scenes{grid-template-columns:repeat(2,1fr)}
+}
+@media (min-width:768px) and (max-width:1019px){
+  .stats{grid-template-columns:repeat(4,1fr)}
+}
+@media (max-width:767px){
+  .nav-toggle{display:inline-flex}
+  .nav{position:absolute;left:0;right:0;top:100%;display:none;flex-direction:column;gap:0;background:var(--card);border-bottom:1px solid var(--line);box-shadow:0 14px 28px rgba(18,49,46,.1);padding:.4rem 4vw 1rem}
+  .nav.open{display:flex}
+  .nav a{padding:.72rem 0;border-bottom:1px solid var(--line);font-size:1rem}
+  .nav a:last-child{border-bottom:none}
+  .btn-fav{padding:.42rem .7rem}
+  .hero-cta .btn{flex:1 1 auto}
+  .filters{flex-direction:column;align-items:stretch}
+  .search input{max-width:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body id="top">
+
+<svg class="sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="tx-mark" viewBox="0 0 128 128">
+    <path d="M64 10C42 10 21 36 20 65c-1 29 18 49 44 51 27 2 44-19 44-49C108 35 90 10 64 10Z" fill="#FCFEFD"/>
+    <circle cx="81" cy="86" r="17" fill="#F0A22E"/>
+    <path d="M27 110c24 9 50 9 74 0" fill="none" stroke="#F0A22E" stroke-width="7" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="tx-mark-inv" viewBox="0 0 128 128">
+    <path d="M64 10C42 10 21 36 20 65c-1 29 18 49 44 51 27 2 44-19 44-49C108 35 90 10 64 10Z" fill="#F4FAF8"/>
+    <circle cx="81" cy="86" r="17" fill="#12312E"/>
+    <path d="M27 110c24 9 50 9 74 0" fill="none" stroke="#F0A22E" stroke-width="7" stroke-linecap="round"/>
+  </symbol>
+</svg>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="溏心 品牌首页">
+      <svg class="mark" aria-hidden="true"><use href="#tx-mark"></use></svg>
+      <span class="brand-name">溏心</span>
+    </a>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#brand">品牌标识</a>
+      <a href="#assets">标识下载</a>
+      <a href="#scenes">应用场景</a>
+      <a href="#system">视觉规范</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <div class="header-actions">
+      <button class="btn-fav" id="favBtn" type="button" aria-pressed="false">☆ 收藏本页</button>
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">品牌视觉在线中心</p>
+        <h1 id="heroTitle">溏心logo网页版</h1>
+        <p class="hero-lede">溏心是一个以半熟蛋为灵感的餐桌品牌，主打溏心蛋、流心月饼与低温慢煮小食。这个溏心logo网页版把品牌主标识、横版组合、单色反白与图形图标集中在一处，加盟商、包装供应商与媒体伙伴无需安装任何设计软件，即可在线比对版本、复制标准色值、查阅最小尺寸与留白要求。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#assets">查看 6 套标识版本</a>
+          <a class="btn btn-outline" href="#system">阅读视觉规范</a>
+          <button class="btn btn-like" id="likeBtn" type="button" aria-pressed="false">赞 <span id="likeCount">1,286</span></button>
+        </div>
+        <div class="stats">
+          <div><strong>6 套</strong><span>标识与组合版本</span></div>
+          <div><strong>4 组</strong><span>品牌标准色</span></div>
+          <div><strong>24px</strong><span>最小安全尺寸</span></div>
+          <div><strong>12 年</strong><span>品牌持续经营</span></div>
+        </div>
+      </div>
+      <div class="hero-plate">
+        <svg class="mark" role="img" aria-label="溏心品牌图形标识：蛋白轮廓包裹偏心蛋心"><use href="#tx-mark"></use></svg>
+        <p class="plate-word">溏心</p>
+        <p class="plate-cap">主标识 · 正形 / 标准配色</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="brand" aria-labelledby="brandTitle">
+    <div class="wrap">
+      <p class="eyebrow">标识释义</p>
+      <h2 id="brandTitle">一枚溏心蛋，构成溏心的全部识别</h2>
+      <p class="section-intro">标识的造型来自对半切开的一枚溏心蛋：蛋白是留白，蛋心是记忆点。整个图形只用一条闭合曲线、一个偏心圆与一段托底弧线构成，因此在门头灯箱、封口贴与手机头像这些尺度差异极大的场景里都能保持一致辨识。</p>
+      <div class="cards">
+        <article class="card">
+          <span class="card-num">01</span>
+          <h3>蛋白轮廓</h3>
+          <p>由两段曲率不同的弧线闭合而成，左侧略高、右侧略收，模拟蛋黄自然流动时的倾斜感，缩到最小尺寸仍能看出蛋形。</p>
+        </article>
+        <article class="card">
+          <span class="card-num">02</span>
+          <h3>溏心圆点</h3>
+          <p>偏心圆位于轮廓右下三分之一处，取色 #F0A22E，是整套视觉里唯一的高饱和色块，用来在货架与外卖列表中第一时间抓住视线。</p>
+        </article>
+        <article class="card">
+          <span class="card-num">03</span>
+          <h3>托底弧线</h3>
+          <p>图形下方的一段浅弧代表托盘与地平线，让标识在横排组合中获得稳定的视觉重心，避免蛋形悬浮造成的失衡。</p>
+        </article>
+        <article class="card">
+          <span class="card-num">04</span>
+          <h3>字体与呼吸感</h3>
+          <p>中文标准字以中宫偏扁的现代黑体为基础手工修正，笔画末端收圆与蛋心呼应；图形与文字之间的留白固定为蛋心直径的 1.5 倍。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="assets" aria-labelledby="assetsTitle">
+    <div class="wrap">
+      <p class="eyebrow">在线取用</p>
+      <h2 id="assetsTitle">标识下载与版本筛选</h2>
+      <p class="section-intro">以下六套版本覆盖门头、包装、外卖物料与社媒账号等常见落位。每张卡片都标注了格式与最小使用尺寸，点击「复制链接」即可把溏心logo网页版的对应版本地址发给对接人，也可以在上方按类型筛选或直接搜索关键词。</p>
+
+      <div class="filters">
+        <div class="chips" role="group" aria-label="按版本类型筛选">
+          <button class="filter-chip is-active" type="button" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="filter-chip" type="button" data-tag="主标识" aria-pressed="false">主标识</button>
+          <button class="filter-chip" type="button" data-tag="横版" aria-pressed="false">横版</button>
+          <button class="filter-chip" type="button" data-tag="图标" aria-pressed="false">图标</button>
+          <button class="filter-chip" type="button" data-tag="反白" aria-pressed="false">反白</button>
+          <button class="filter-chip" type="button" data-tag="竖版" aria-pressed="false">竖版</button>
+          <button class="filter-chip" type="button" data-tag="印章" aria-pressed="false">印章</button>
+        </div>
+        <label class="search">
+          <span class="sr-only">搜索标识版本</span>
+          <input id="assetSearch" type="search" placeholder="搜索版本或格式，例如：反白、SVG">
+        </label>
+      </div>
+
+      <p class="result-count" id="assetCount" aria-live="polite">当前显示 6 / 6 个版本</p>
+
+      <div class="assets" id="assetList">
+        <article class="asset" data-name="主标识（正形）" data-tags="主标识 正形 彩色 svg 矢量">
+          <div class="asset-preview">
+            <svg class="mark" aria-hidden="true"><use href="#tx-mark"></use></svg>
+            <span class="wordmark">溏心</span>
+          </div>
+          <h3>主标识（正形）</h3>
+          <p>图形与中文标准字上下居中的完整组合，用于门头招牌、包装正面与宣传主画面。</p>
+          <ul class="meta"><li>SVG / PDF 矢量</li><li>最小宽度 24px</li><li>标准配色</li></ul>
+          <button class="btn-line" type="button" data-copy="https://logo.tangxin-brand.cn/primary" data-msg="已复制主标识链接">复制链接</button>
+        </article>
+
+        <article class="asset" data-name="横版组合" data-tags="横版 组合 彩色 svg 矢量 外卖">
+          <div class="asset-preview">
+            <svg class="mark" aria-hidden="true"><use href="#tx-mark"></use></svg>
+            <span class="wordmark">溏心</span>
+          </div>
+          <h3>横版组合</h3>
+          <p>图形在左、文字在右的横向排布，适合外卖封口贴、杯身细长区域与网页导航条。</p>
+          <ul class="meta"><li>SVG / PDF 矢量</li><li>最小高度 20px</li><li>横排优先</li></ul>
+          <button class="btn-line" type="button" data-copy="https://logo.tangxin-brand.cn/horizontal" data-msg="已复制横版组合链接">复制链接</button>
+        </article>
+
+        <article class="asset" data-name="图形图标" data-tags="图标 图形 png 透明 头像">
+          <div class="asset-preview">
+            <svg class="mark" aria-hidden="true"><use href="#tx-mark"></use></svg>
+          </div>
+          <h3>图形图标（无文字）</h3>
+          <p>去掉标准字后的纯图形版本，用于社交平台头像、小程序图标与 32px 以下的极小落位。</p>
+          <ul class="meta"><li>PNG 透明底 / SVG</li><li>最小 24px</li><li>正方形安全区</li></ul>
+          <button class="btn-line" type="button" data-copy="https://logo.tangxin-brand.cn/icon" data-msg="已复制图形图标链接">复制链接</button>
+        </article>
+
+        <article class="asset" data-name="单色反白版" data-tags="反白 单色 深底 png 透明">
+          <div class="asset-preview dark">
+            <svg class="mark" aria-hidden="true"><use href="#tx-mark-inv"></use></svg>
+          </div>
+          <h3>单色反白版</h3>
+          <p>专为深色背景与纯色印刷准备的版本，蛋心挖空露出底色，适合烫金、丝印与夜景灯箱。</p>
+          <ul class="meta"><li>PNG 透明底 / SVG</li><li>仅限深底使用</li><li>可转单色印刷</li></ul>
+          <button class="btn-line" type="button" data-copy="https://logo.tangxin-brand.cn/inverse" data-msg="已复制反白版链接">复制链接</button>
+        </article>
+
+        <article class="asset" data-name="竖版堆叠组合" data-tags="竖版 堆叠 组合 svg 门头">
+          <div class="asset-preview column">
+            <svg class="mark" aria-hidden="true"><use href="#tx-mark"></use></svg>
+            <span class="wordmark">溏心</span>
+          </div>
+          <h3>竖版堆叠组合</h3>
+          <p>图形在上、文字在下的堆叠形式，适配窄幅门柱、竖向导视牌与菜单封面。</p>
+          <ul class="meta"><li>SVG / PDF 矢量</li><li>最小宽度 40px</li><li>居中轴线</li></ul>
+          <button class="btn-line" type="button" data-copy="https://logo.tangxin-brand.cn/vertical" data-msg="已复制竖版组合链接">复制链接</button>
+        </article>
+
+        <article class="asset" data-name="圆形印章版" data-tags="印章 圆形 png 小尺寸 贴纸">
+          <div class="asset-preview">
+            <span class="stamp"><svg class="mark" aria-hidden="true"><use href="#tx-mark"></use></svg></span>
+          </div>
+          <h3>圆形印章版</h3>
+          <p>把蛋形收进圆框内的印章形式，常用于包装封口贴纸、集章卡与堂食小票。</p>
+          <ul class="meta"><li>PNG 透明底</li><li>直径 ≥ 18mm</li><li>限周边物料</li></ul>
+          <button class="btn-line" type="button" data-copy="https://logo.tangxin-brand.cn/stamp" data-msg="已复制印章版链接">复制链接</button>
+        </article>
+      </div>
+
+      <p class="empty" id="assetEmpty" hidden>没有匹配的版本，换个关键词试试，例如「反白」「图标」或「SVG」。</p>
+    </div>
+  </section>
+
+  <section class="section" id="scenes" aria-labelledby="scenesTitle">
+    <div class="wrap">
+      <p class="eyebrow">落位参考</p>
+      <h2 id="scenesTitle">标识在真实场景中的样子</h2>
+      <p class="section-intro">同一枚蛋在不同材质上会呈现截然不同的观感。以下四组参考图说明溏心logo网页版各版本的实际使用方式，也提醒合作方注意底材、反光与观看距离对识别度的影响。</p>
+      <div class="scenes">
+        <figure class="scene">
+          <img src="https://picsum.photos/seed/tangxin-shop/800/480" alt="溏心logo网页版主标识应用于门店灯箱招牌的实景效果" width="800" height="480" loading="lazy">
+          <figcaption>
+            <h3>门店灯箱与门头</h3>
+            <p>灯箱采用主标识正形，蛋心单独发光，夜间三米外仍可辨认轮廓与暖色蛋心。</p>
+          </figcaption>
+        </figure>
+        <figure class="scene">
+          <img src="https://picsum.photos/seed/tangxin-box/800/480" alt="溏心蛋礼盒包装上烫金的溏心logo网页版反白标识" width="800" height="480" loading="lazy">
+          <figcaption>
+            <h3>礼盒与烫金包装</h3>
+            <p>深墨绿纸盒配单色反白版，蛋心位置做压凹处理，触感与视觉同时留下记忆点。</p>
+          </figcaption>
+        </figure>
+        <figure class="scene">
+          <img src="https://picsum.photos/seed/tangxin-cup/800/480" alt="外卖杯身与封口贴上使用的溏心logo网页版横版组合标识" width="800" height="480" loading="lazy">
+          <figcaption>
+            <h3>外卖杯身与封口贴</h3>
+            <p>横版组合贴合杯身弧度，封口贴则使用圆形印章版，尺寸控制在 30mm 以内最清晰。</p>
+          </figcaption>
+        </figure>
+        <figure class="scene">
+          <img src="https://picsum.photos/seed/tangxin-menu/800/480" alt="社交媒体头像与电子菜单封面上的溏心logo网页版图形图标" width="800" height="480" loading="lazy">
+          <figcaption>
+            <h3>头像与电子菜单</h3>
+            <p>社媒头像使用图形图标，安全区留出 12% 边距；电子菜单封面沿用标准配色，避免额外滤镜。</p>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="system" aria-labelledby="systemTitle">
+    <div class="wrap">
+      <p class="eyebrow">视觉规范</p>
+      <h2 id="systemTitle">色值、比例与使用禁区</h2>
+      <p class="section-intro">色彩是溏心识别里最容易被记住的部分，也最容易被误用。品牌主色为暖调的溏心黄，搭配低明度石青作深底，中性色取带一点绿调的蛋清白，避免印刷时泛黄发灰。点击任意色块即可复制色值。</p>
+      <div class="system-grid">
+        <div>
+          <div class="swatches">
+            <button class="swatch" type="button" data-copy="#F0A22E" data-msg="已复制色值 #F0A22E">
+              <span class="chip-color" style="background:#F0A22E"></span>
+              <span class="swatch-name">溏心黄</span>
+              <span class="swatch-hex">#F0A22E</span>
+            </button>
+            <button class="swatch" type="button" data-copy="#12312E" data-msg="已复制色值 #12312E">
+              <span class="chip-color" style="background:#12312E"></span>
+              <span class="swatch-name">石青</span>
+              <span class="swatch-hex">#12312E</span>
+            </button>
+            <button class="swatch" type="button" data-copy="#F7FAF9" data-msg="已复制色值 #F7FAF9">
+              <span class="chip-color" style="background:#F7FAF9"></span>
+              <span class="swatch-name">蛋清白</span>
+              <span class="swatch-hex">#F7FAF9</span>
+            </button>
+            <button class="swatch" type="button" data-copy="#B5641B" data-msg="已复制色值 #B5641B">
+              <span class="chip-color" style="background:#B5641B"></span>
+              <span class="swatch-name">焦糖</span>
+              <span class="swatch-hex">#B5641B</span>
+            </button>
+          </div>
+        </div>
+        <div class="rules">
+          <h3>四条硬性规则</h3>
+          <ul>
+            <li><strong>最小尺寸：</strong>主标识宽度不低于 24px（印刷 12mm），印章版直径不低于 18mm，低于此值改用图形图标。</li>
+            <li><strong>留白比例：</strong>标识四周留白不少于蛋心直径的 1.5 倍，留白区内不得放入文字或图形。</li>
+            <li><strong>禁止变形：</strong>不允许拉伸、压缩、旋转、加描边、加投影或替换蛋心颜色。</li>
+            <li><strong>底色搭配：</strong>深底只用单色反白版，浅底只用主标识正形；照片背景需先加不小于 60% 的纯色遮罩。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <p class="eyebrow">常见问题</p>
+      <h2 id="faqTitle">关于溏心logo网页版的五个问答</h2>
+      <div class="faq">
+        <details>
+          <summary>溏心logo网页版能直接下载矢量文件吗？</summary>
+          <p>页面提供各版本的在线预览与链接复制，矢量原文件由品牌视觉中心按授权范围发放。已签署合作文件的供应商可凭项目编号在本页复制对应链接，向视觉中心申请 SVG 与 PDF 打包件。</p>
+        </details>
+        <details>
+          <summary>更换品牌主色需要重新申请授权吗？</summary>
+          <p>需要。溏心黄 #F0A22E 是品牌固定主色，任何偏色、渐变或金属化处理都属于修改，须经视觉中心书面确认，并在打样阶段提供实物色卡比对。</p>
+        </details>
+        <details>
+          <summary>反白版可以用在照片或视频画面上吗？</summary>
+          <p>不建议直接使用。复杂背景会削弱蛋形轮廓，若必须叠加，请先铺设不小于 60% 的深色遮罩，再使用单色反白版，并保证蛋心位置不被主体内容遮挡。</p>
+        </details>
+        <details>
+          <summary>标识最小可以做多小？</summary>
+          <p>主标识最小宽度 24px，印刷对应 12mm；横版组合最小高度 20px。小于这个尺度时，蛋心与托底弧线会糊成一团，请改用图形图标或圆形印章版。</p>
+        </details>
+        <details>
+          <summary>我可以在包装上自行添加副标或宣传语吗？</summary>
+          <p>可以，但副标须与标识保持两倍蛋心直径的距离，字号不超过中文标准字的三分之一，且不得使用描边发光字体。最终确认稿请连同排版效果图一并回传审核。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <a class="brand footer-brand" href="#top">
+        <svg class="mark" aria-hidden="true"><use href="#tx-mark"></use></svg>
+        <span class="brand-name">溏心</span>
+      </a>
+      <p>溏心logo网页版 · 品牌视觉在线中心，集中提供标识版本、标准色值与使用规范。</p>
+    </div>
+    <nav aria-label="页脚导航">
+      <h3>页面导航</h3>
+      <ul>
+        <li><a href="#brand">品牌标识释义</a></li>
+        <li><a href="#assets">标识下载与筛选</a></li>
+        <li><a href="#scenes">应用场景参考</a></li>
+        <li><a href="#system">色值与视觉规范</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div>
+      <h3>合作与授权</h3>
+      <p>品牌视觉中心：brand@tangxin-brand.cn</p>
+      <p>授权审核：每周一、周四集中回复</p>
+      <p>本页内容与标识仅限授权伙伴在约定范围内使用。</p>
+    </div>
+  </div>
+  <p class="copyright">© 2026 溏心餐饮管理有限公司 · 溏心logo网页版 保留所有权利</p>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "溏心",
+      "url": "https://www.tangxin-brand.cn/logo",
+      "description": "溏心是以半熟蛋为灵感的餐桌品牌，本页为其官方品牌标识在线展示与下载页面。",
+      "brand": { "@type": "Brand", "name": "溏心", "slogan": "一枚溏心，半熟刚好" }
+    },
+    {
+      "@type": "WebPage",
+      "name": "溏心logo网页版_品牌标识在线下载_溏心蛋视觉规范",
+      "url": "https://www.tangxin-brand.cn/logo",
+      "inLanguage": "zh-CN",
+      "dateModified": "2026-12-24",
+      "isPartOf": { "@type": "WebSite", "name": "溏心logo网页版", "url": "https://www.tangxin-brand.cn/" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "溏心logo网页版能直接下载矢量文件吗？",
+          "acceptedAnswer": { "@type": "Answer", "text": "页面提供各版本的在线预览与链接复制，矢量原文件由品牌视觉中心按授权范围发放。" }
+        },
+        {
+          "@type": "Question",
+          "name": "标识最小可以做多小？",
+          "acceptedAnswer": { "@type": "Answer", "text": "主标识最小宽度 24px，印刷对应 12mm；横版组合最小高度 20px，更小尺度请改用图形图标。" }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function () {
+  /* 1. 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  function closeNav() {
+    nav.classList.remove('open');
+    navToggle.setAttribute('aria-expanded', 'false');
+    navToggle.textContent = '菜单';
+  }
+  navToggle.addEventListener('click', function () {
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  nav.addEventListener('click', function (e) {
+    if (e.target.tagName === 'A') closeNav();
+  });
+
+  /* 2. 标识版本筛选 + 搜索 */
+  var searchInput = document.getElementById('assetSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.filter-chip'));
+  var assets = Array.prototype.slice.call(document.querySelectorAll('.asset'));
+  var countEl = document.getElementById('assetCount');
+  var emptyEl = document.getElementById('assetEmpty');
+  var activeTag = '全部';
+
+  function applyFilter() {
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    assets.forEach(function (card) {
+      var tags = (card.dataset.tags || '').split(' ');
+      var haystack = ((card.dataset.name || '') + ' ' + card.dataset.tags + ' ' + card.textContent).toLowerCase();
+      var matchTag = activeTag === '全部' || tags.indexOf(activeTag) > -1;
+      var matchText = !q || haystack.indexOf(q) > -1;
+      var ok = matchTag && matchText;
+      card.classList.toggle('hide', !ok);
+      if (ok) shown++;
+    });
+    countEl.textContent = '当前显示 ' + shown + ' / ' + assets.length + ' 个版本';
+    emptyEl.hidden = shown !== 0;
+  }
+
+  chips.forEach(function (chip) {
+    chip.addEventListener('click', function () {
+      chips.forEach(function (c) {
+        c.classList.remove('is-active');
+        c.setAttribute('aria-pressed', 'false');
+      });
+      chip.classList.add('is-active');
+      chip.setAttribute('aria-pressed', 'true');
+      activeTag = chip.dataset.tag;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 3. 复制链接 / 复制色值 Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg) {
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toast.classList.remove('show'); }, 2200);
+  }
+  document.addEventListener('click', function (e) {
+    var btn = e.target.closest('[data-copy]');
+    if (!btn) return;
+    var value = btn.dataset.copy;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(value).catch(function () {});
+    }
+    showToast(btn.dataset.msg || ('已复制：' + value));
+  });
+
+  /* 4. 点赞数字变化 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var baseLikes = 1286;
+  likeBtn.addEventListener('click', function () {
+    var on = likeBtn.getAttribute('aria-pressed') === 'true';
+    var next = !on;
+    likeBtn.setAttribute('aria-pressed', next ? 'true' : 'false');
+    likeCount.textContent = (baseLikes + (next ? 1 : 0)).toLocaleString('en-US');
+    showToast(next ? '已为溏心标识点赞，感谢支持' : '已取消点赞');
+  });
+
+  /* 5. 收藏状态切换 */
+  var favBtn = document.getElementById('favBtn');
+  favBtn.addEventListener('click', function () {
+    var on = favBtn.getAttribute('aria-pressed') === 'true';
+    var next = !on;
+    favBtn.setAttribute('aria-pressed', next ? 'true' : 'false');
+    favBtn.textContent = next ? '★ 已收藏' : '☆ 收藏本页';
+    showToast(next ? '已收藏本页，可在浏览器书签中找到' : '已取消收藏');
+  });
+
+  /* 6. FAQ 手风琴 */
+  var details = Array.prototype.slice.call(document.querySelectorAll('.faq details'));
+  details.forEach(function (d) {
+    d.addEventListener('toggle', function () {
+      if (d.open) {
+        details.forEach(function (other) { if (other !== d) other.open = false; });
+      }
+    });
+  });
+
+  /* 7. 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function () {
+    if (window.scrollY > 620) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, { passive: true });
+  toTop.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
